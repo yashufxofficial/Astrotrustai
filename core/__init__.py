@@ -1,1 +1,1 @@
-# core
+# AstroTrust AI core modules
